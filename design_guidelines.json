@@ -1,0 +1,148 @@
+{
+  "theme_and_archetype": {
+    "domain": "Enterprise SaaS / Control Center (Private Security)",
+    "theme": "Light Content / Dark Sidebar (Hybrid)",
+    "archetype": "Archetype 4: Swiss & High-Contrast",
+    "reasoning": "A security operations center ('centre de pilotage') requires absolute authority, precision, and clarity. High contrast ensures readability in operational environments. We strictly avoid 'tech-bro' gradients or playful elements."
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#1E3A8A",
+      "dark": "#172554",
+      "light": "#3B82F6",
+      "description": "Bleu professionnel - used for primary CTAs, active states, and key interactive highlights."
+    },
+    "sidebar": {
+      "DEFAULT": "#0F172A",
+      "text": "#F8FAFC",
+      "active_bg": "#1E293B",
+      "description": "Bleu nuit - used exclusively for the main navigation sidebar to ground the application and separate navigation from content."
+    },
+    "background": {
+      "app": "#F8FAFC",
+      "card": "#FFFFFF",
+      "description": "Blanc cassé - used for the main app background to reduce eye strain, pure white for content cards to pop off the surface."
+    },
+    "status": {
+      "success": "#10B981",
+      "success_bg": "#D1FAE5",
+      "warning": "#F59E0B",
+      "warning_bg": "#FEF3C7",
+      "error": "#EF4444",
+      "error_bg": "#FEE2E2",
+      "info": "#3B82F6",
+      "info_bg": "#DBEAFE",
+      "description": "Vert validation (#10B981) for success. Standard semantic colors for other operational statuses (Urgent, Bloqué, etc.)."
+    },
+    "neutral": {
+      "border": "#E2E8F0",
+      "text_main": "#0F172A",
+      "text_muted": "#64748B",
+      "description": "Gris léger (#E2E8F0) for borders to maintain crisp separation without heavy contrast."
+    }
+  },
+  "typography": {
+    "strategy": "High legibility with authoritative, structured headings.",
+    "font_family": {
+      "heading": "System Font (San Francisco/Roboto) or Manrope/Cabinet Grotesk if custom fonts are available.",
+      "body": "System Font (Inter equivalent) optimized for data density."
+    },
+    "scales": {
+      "h1": { "fontSize": 32, "lineHeight": 40, "fontWeight": "800", "letterSpacing": -1 },
+      "h2": { "fontSize": 24, "lineHeight": 32, "fontWeight": "700", "letterSpacing": -0.5 },
+      "h3": { "fontSize": 20, "lineHeight": 28, "fontWeight": "600", "letterSpacing": -0.2 },
+      "body": { "fontSize": 16, "lineHeight": 24, "fontWeight": "400" },
+      "small": { "fontSize": 14, "lineHeight": 20, "fontWeight": "400" },
+      "badge": { "fontSize": 12, "lineHeight": 16, "fontWeight": "600", "letterSpacing": 0.5, "textTransform": "uppercase" }
+    }
+  },
+  "layout_and_spacing": {
+    "grid": "8pt base scale",
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "2xl": 48
+    },
+    "responsive_strategy": {
+      "desktop_web": "Left fixed sidebar (250px) in #0F172A + fluid right content area in #F8FAFC with max-width container (max-w-7xl) for optimal reading line length.",
+      "mobile_tablet": "Bottom tab navigation for standard users (Agents). Hamburger menu/Drawer for dense Admin/Entreprise views. Cards switch to full-width and stacking on mobile."
+    }
+  },
+  "component_anatomy": {
+    "cards": {
+      "background": "#FFFFFF",
+      "borderRadius": 12,
+      "padding": 24,
+      "borderWidth": 1,
+      "borderColor": "#E2E8F0",
+      "shadow": "Soft ambient shadow (elevation: 2 on Android, shadowOpacity: 0.04 on iOS, shadowOffset: { width: 0, height: 4 }, shadowRadius: 12)"
+    },
+    "buttons": {
+      "primary": { "backgroundColor": "#1E3A8A", "color": "#FFFFFF", "borderRadius": 8, "paddingVertical": 12, "paddingHorizontal": 24, "fontWeight": "600", "alignItems": "center" },
+      "secondary": { "backgroundColor": "transparent", "color": "#1E3A8A", "borderWidth": 1, "borderColor": "#E2E8F0", "borderRadius": 8, "paddingVertical": 12, "paddingHorizontal": 24, "alignItems": "center" }
+    },
+    "badges": {
+      "borderRadius": 9999,
+      "paddingVertical": 4,
+      "paddingHorizontal": 10,
+      "flexDirection": "row",
+      "alignItems": "center",
+      "gap": 6,
+      "variants": {
+        "En cours": { "bg": "#DBEAFE", "color": "#1E3A8A" },
+        "Urgent": { "bg": "#FEE2E2", "color": "#EF4444" },
+        "Terminé": { "bg": "#F3F4F6", "color": "#6B7280" },
+        "Validé": { "bg": "#D1FAE5", "color": "#10B981" },
+        "Bloqué/Signalé": { "bg": "#FEF3C7", "color": "#B45309" }
+      }
+    },
+    "avatars": {
+      "style": "Initials only. No stock photos. Use solid background colors derived from the user's name (e.g., #1E3A8A, #10B981, #F59E0B) with pure white text.",
+      "sizes": { "sm": 32, "md": 40, "lg": 56 }
+    },
+    "tables_lists": {
+      "desktop": "Standard data table with sticky headers, crisp borders (#E2E8F0), and hover states row (#F8FAFC). Align numbers right, text left.",
+      "mobile": "Convert table rows to stacked cards. Show primary identifier (Name/Mission Title) prominent, with secondary data (Date/Location) below in smaller muted text."
+    },
+    "inputs": {
+      "borderWidth": 1,
+      "borderColor": "#E2E8F0",
+      "borderRadius": 8,
+      "padding": 12,
+      "backgroundColor": "#FFFFFF",
+      "activeBorderColor": "#1E3A8A"
+    }
+  },
+  "icons": {
+    "library": "@expo/vector-icons (Feather or Lucide)",
+    "rules": "No emojis. Use strictly geometric, monoline icons (strokeWidth: 2). Keep them functional and sparse.",
+    "mapping": {
+      "dashboard": "grid",
+      "users": "users",
+      "missions": "briefcase",
+      "emergencies": "alert-triangle",
+      "validations": "check-circle",
+      "settings": "settings"
+    }
+  },
+  "mockup_references": [
+    "https://customer-assets.emergentagent.com/job_e1d436de-2089-497f-91af-c7e5ed426d8d/artifacts/gei5s6t1_ADMIN%201.2.3.4%20%20Profil%20non%20valide%2C%20Signal%C3%A9%2C%20Dashboard%2C%20Urgence%20appli.png",
+    "https://customer-assets.emergentagent.com/job_e1d436de-2089-497f-91af-c7e5ed426d8d/artifacts/25i3qsco_ADMIN%203%20Dashborde%20Final.png",
+    "https://customer-assets.emergentagent.com/job_e1d436de-2089-497f-91af-c7e5ed426d8d/artifacts/8524f07b_AGENT%201%20Cr%C3%A9ation%20compte.png",
+    "https://customer-assets.emergentagent.com/job_e1d436de-2089-497f-91af-c7e5ed426d8d/artifacts/q6un2913_AGENT%202%20Dashboard.png",
+    "https://customer-assets.emergentagent.com/job_e1d436de-2089-497f-91af-c7e5ed426d8d/artifacts/89f1fitg_AGENT%203%20Recherche%20Consultation%20missions.png"
+  ],
+  "instructions_to_main_agent": [
+    "Build a strictly responsive hybrid UI using React Native Expo. The app must work seamlessly on Expo Web (using the fixed Sidebar layout) and Mobile (using Bottom Tabs/Hamburger Drawer).",
+    "Enforce the 8pt grid system meticulously using padding/margin values strictly from the spacing scale: 4, 8, 16, 24, 32, 48.",
+    "NO gradients allowed anywhere. Use flat, crisp, solid colors. BANNED: purple gradients, social media UI patterns.",
+    "Mocked data must sound highly professional (e.g., 'Agent de sécurité SSIAP 1', 'Mission Stade de France', 'Contrôle d\\'accès'). Do NOT use 'lorem ipsum'.",
+    "Ensure all interactive elements and key informational views have a 'data-testid' attribute (e.g., data-testid='btn-accept-mission') to facilitate robust automated testing.",
+    "Build custom mock components for Dashboard KPIs, matching the layout of the color-coded summary boxes seen in the mockups (e.g., green for Validations, red for Emergencies).",
+    "Avatars must programmatically display user initials with a solid background. Ban all external image URLs (e.g., Unsplash, stock photos) for avatars.",
+    "Create a modular navigation system: a role selector on login that dynamically switches between the 3 spaces (Entreprise, Agent, Admin)."
+  ]
+}
