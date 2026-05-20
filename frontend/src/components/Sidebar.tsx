@@ -37,7 +37,7 @@ export function Sidebar({ items, brand, user, testID }: SidebarProps) {
 
   if (isMobile) {
     return (
-      <>
+      <View style={{ alignSelf: "stretch", width: "100%" }}>
         <View style={styles.topBar} testID={testID}>
           <TouchableOpacity
             onPress={() => setOpen(true)}
@@ -67,7 +67,7 @@ export function Sidebar({ items, brand, user, testID }: SidebarProps) {
             </Pressable>
           </Pressable>
         </Modal>
-      </>
+      </View>
     );
   }
 
@@ -161,6 +161,8 @@ const styles = StyleSheet.create({
   // Mobile top bar
   topBar: {
     height: 56,
+    width: "100%",
+    alignSelf: "stretch",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",

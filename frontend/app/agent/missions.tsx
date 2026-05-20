@@ -13,17 +13,17 @@ import { useResponsive } from "../../src/useResponsive";
 import { api } from "../../src/api";
 
 const TABS = [
-  { id: "urgent", label: "Urgentes", icon: "alert-triangle" as const },
-  { id: "compatible", label: "Compatibles", icon: "target" as const },
-  { id: "available", label: "Disponibles", icon: "calendar" as const },
-  { id: "recent", label: "Récentes", icon: "clock" as const },
+  { id: "urgentes", label: "Urgentes", icon: "alert-triangle" as const },
+  { id: "compatibles", label: "Compatibles", icon: "target" as const },
+  { id: "disponibles", label: "Disponibles", icon: "calendar" as const },
+  { id: "recentes", label: "Récentes", icon: "clock" as const },
 ];
 
 export default function MissionsConsultation() {
   const { isMobile } = useResponsive();
   const [missions, setMissions] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
-  const [tab, setTab] = useState("urgent");
+  const [tab, setTab] = useState("urgentes");
 
   useEffect(() => {
     (async () => {
@@ -38,10 +38,10 @@ export default function MissionsConsultation() {
   }, []);
 
   const filtered = missions.filter((m) => {
-    if (tab === "urgent") return m.urgent;
-    if (tab === "compatible") return ["Agent de sécurité", "Rondier"].includes(m.job);
-    if (tab === "available") return m.status === "published";
-    if (tab === "recent") return true;
+    if (tab === "urgentes") return m.urgent;
+    if (tab === "compatibles") return ["Agent de sécurité", "Rondier"].includes(m.job);
+    if (tab === "disponibles") return m.status === "published";
+    if (tab === "recentes") return true;
     return true;
   });
 
@@ -57,7 +57,7 @@ export default function MissionsConsultation() {
       <View style={styles.tabsRow} testID="mission-tabs">
         {TABS.map((t) => {
           const active = tab === t.id;
-          const count = t.id === "urgent" ? missions.filter((m) => m.urgent).length : missions.length;
+          const count = t.id === "urgentes" ? missions.filter((m) => m.urgent).length : missions.length;
           return (
             <TouchableOpacity
               key={t.id}
